@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.interestratehistory/interestratehistory",
+  "title": "InterestRateHistory.com U.S. Rates & Yield Curves MCP",
+  "description": "Historical U.S. mortgage rates, Treasury yield curves, FOMC decisions, SOFR, TIPS & CPI-U.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.interestratehistory.com",
+  "repository": {
+    "url": "https://github.com/ticklayer/interestratehistory",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.interestratehistory.com/mcp"
+    }
+  ]
+}

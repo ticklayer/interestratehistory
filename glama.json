@@ -1,0 +1,12 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["ticklayer"],
+  "name": "InterestRateHistory.com",
+  "identifier": "com.interestratehistory/interestratehistory",
+  "homepage": "https://www.interestratehistory.com",
+  "endpoint": "https://www.interestratehistory.com/mcp",
+  "transport": "streamable-http",
+  "license": "MIT",
+  "categories": ["finance", "data", "economics", "real-estate"],
+  "description": "Zero-install remote MCP server for historical U.S. mortgage rates (30-year & 15-year PMMS), Treasury par & TIPS yield curves, yield curve spreads & inversions, Federal Reserve FOMC policy decisions, SOFR/EFFR overnight benchmarks, CPI-U inflation, and mortgage/real-rate calculators (1947-present)."
+}
